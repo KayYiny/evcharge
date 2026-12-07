@@ -215,7 +215,12 @@ src/evcharge/
     └── components/                               主题、图表、卡片墙、详情、筛选、表单
 scripts/                                          历史数据生成、图标、车牌测试、双平台打包
 tests/test_project.py                             unittest 用例
-docs/                                             构建说明、界面截图与 Word/PDF 版设计文档
+docs/
+├── 01-项目设计文档-81页原版/                     完整设计文档（Word / PDF）
+├── 02-课程设计报告-30页版/                       按学校模板排版的提交版（Word / PDF / .univer 源）
+├── 03-答辩材料/                                  已填写的答辩现场记录表与答辩问答参考
+├── 04-项目截图/images/                           界面截图
+└── 05-其他文档/                                  Windows 打包说明
 demo-data/                                        示例数据备份
 data/                                             数据库、导出与日志（运行时生成，已 gitignore）
 ```

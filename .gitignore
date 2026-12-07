@@ -22,3 +22,6 @@ data/*.json
 release/
 .idea/
 .vscode/
+
+# 外部工具的补丁备份（与本项目无关）
+.xdpool-patch-backup/
