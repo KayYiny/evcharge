@@ -18,9 +18,9 @@
 
 | 实时监控 | 数据分析 |
 |---|---|
-| ![实时监控](docs/images/shot_monitor.png) | ![数据分析](docs/images/shot_analysis.png) |
+| ![实时监控](docs/04-项目截图/images/shot_monitor.png) | ![数据分析](docs/04-项目截图/images/shot_analysis.png) |
 | **订单管理** | **AI 报告** |
-| ![订单管理](docs/images/shot_orders.png) | ![AI 报告](docs/images/shot_ai.png) |
+| ![订单管理](docs/04-项目截图/images/shot_orders.png) | ![AI 报告](docs/04-项目截图/images/shot_ai.png) |
 
 ## 功能
 
@@ -130,7 +130,7 @@ python -m unittest discover -s tests -v
 - Windows：SmartScreen 选「更多信息 → 仍要运行」。
 - macOS：`xattr -cr "dist/充电监控.app"`，或到「系统设置 → 隐私与安全性」点「仍要打开」。
 
-Windows 的详细步骤见 [docs/build-windows-quickstart.md](docs/build-windows-quickstart.md)。
+Windows 的详细步骤见 [docs/05-其他文档/build-windows-quickstart.md](docs/05-其他文档/build-windows-quickstart.md)。
 
 ## 数据与配置
 
