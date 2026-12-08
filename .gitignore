@@ -25,3 +25,6 @@ release/
 
 # 外部工具的补丁备份（与本项目无关）
 .xdpool-patch-backup/
+
+# Univer 文档源文件（体积大，用 docx/pdf 交付即可）
+*.univer
